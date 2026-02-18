@@ -1,8 +1,13 @@
+-- TBC Anniversary compatibility update
+-- Updated deprecated API calls for Interface 20505
+-- Original addon by Sharparam
+-- Maintained for Anniversary by Kryonikal
+
 ## Interface: 20505
 ## Version: v2.31.0-1-g03e664f
 ## Title: KillTrack
 ## Notes: Keeps track of how many kills you have per mob and displays them in a list.
-## Author: Sharparam
+## Author: Sharparam (original), Kryonikal (TBC Anniversary update)
 ## SavedVariables: KILLTRACK
 ## SavedVariablesPerCharacter: KILLTRACK_CHAR
 ## OptionalDeps: LibStub, CallbackHandler-1.0, LibDBIcon-1.0
